@@ -5,7 +5,7 @@
 int main() {
   printf("hello world\n");
   mode_t mode = S_IRUSR | S_IWUSR | S_IRGRP | S_IROTH;
-  int fd = open("hm-2.txt", O_RDWR | O_CREAT, mode);
+  int fd = open("hm-02.txt", O_RDWR | O_CREAT, mode);
   int pid = fork();
   if (pid == 0) { // child path
     char *childStr = "this is child writing\n";

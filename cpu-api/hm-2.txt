@@ -1,2 +1,0 @@
-this is parent writing
-this is child writing
